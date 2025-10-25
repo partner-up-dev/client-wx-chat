@@ -1,0 +1,15 @@
+[project]
+name = "app"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "google-labs-jules[bot]", email = "161369871+google-labs-jules[bot]@users.noreply.github.com"},
+]
+dependencies = ["aiohttp>=3.13.1", "langchain>=1.0.2", "wecom-sdk>=1.0.0", "python-dotenv>=1.1.1", "langchain-openai>=1.0.1"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
